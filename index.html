@@ -1,24 +1,179 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>ION PRINTING SERVICES</title>
-    <style>
-      body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color:#222; display:flex; align-items:center; justify-content:center; height:100vh; margin:0; background: linear-gradient(180deg,#ffffff,#f3f4f6); }
-      .card { background: #fff; padding:32px; border-radius:12px; box-shadow:0 10px 30px rgba(16,24,40,0.08); max-width:720px; text-align:center; }
-      h1 { margin:0 0 8px; font-size:28px; letter-spacing:0.5px; }
-      p { margin:0 0 16px; color:#444; }
-      a.button { display:inline-block; padding:10px 16px; background:#0f62fe; color:#fff; border-radius:8px; text-decoration:none; font-weight:600; }
-      footer { margin-top:18px; font-size:13px; color:#666 }
-    </style>
-  </head>
-  <body>
-    <div class="card">
-      <h1>ION PRINTING SERVICES</h1>
-      <p>Welcome — this is a placeholder page for the ION PRINTING SERVICES repository.</p>
-      <a class="button" href="https://github.com/Sogyi2/ION-PRINTING-SERVICES-" target="_blank" rel="noopener noreferrer">View repository on GitHub</a>
-      <footer>To publish this site: Settings → Pages → Source → Branch: <strong>main</strong> → Folder: <strong>/ (root)</strong></footer>
-    </div>
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAKAMOTO — Earn &amp; Refer</title>
+<style>
+:root{--bg:#f3f7f4;--ink:#14251c;--muted:#66766d;--green:#147a48;--lime:#c9f36b;--card:#fff;--line:#e3ebe5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:#10251a;color:#fff;padding:22px 18px 26px;border-radius:0 0 25px 25px}
+.wrap{max-width:720px;margin:auto;padding:0 16px}
+.top{display:flex;justify-content:space-between;align-items:center}.brand{font-size:22px;font-weight:900;letter-spacing:2px}.tag{font-size:11px;background:#254b34;color:#d8ffad;padding:6px 10px;border-radius:30px}
+h1{font-size:28px;line-height:1.15;margin:24px 0 8px}header p{color:#c4d5ca;margin:0}
+main{padding:18px 0 40px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:17px;margin:12px 0;box-shadow:0 5px 20px #153b1d08}
+.balance{background:#173b29;color:white;border:0}.balance small{color:#c6ddce}.amount{font-size:34px;font-weight:800;margin:4px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{background:#f4f8f4;border-radius:13px;padding:13px}.stat b{display:block;font-size:20px}.muted{color:var(--muted);font-size:13px}
+label{display:block;font-weight:650;margin:12px 0 5px}input,select{width:100%;padding:12px;border:1px solid #d7e2da;border-radius:11px;font:inherit;background:#fff;color:var(--ink)}
+button{border:0;border-radius:12px;background:var(--green);color:#fff;padding:12px 16px;font:700 14px system-ui;cursor:pointer;width:100%;margin-top:12px}
+button.secondary{background:#eaf3ed;color:#175b37}button:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:9px}.row button{width:auto;white-space:nowrap}.linkbox{background:#f4f8f4;border:1px dashed #9ab9a2;padding:11px;border-radius:10px;overflow-wrap:anywhere;font-size:13px}
+nav{display:flex;gap:8px;overflow:auto;margin:14px 0}nav button{width:auto;margin:0;background:#e5eee7;color:#28533a;padding:9px 13px}nav button.active{background:#173b29;color:white}
+section[hidden]{display:none}.notice{padding:11px;border-radius:10px;background:#fff6dc;color:#76530c;font-size:13px}
+.ok{background:#eaf7ee;color:#176337}.products{display:grid;grid-template-columns:1fr 1fr;gap:10px}.product{border:1px solid var(--line);border-radius:14px;padding:12px;background:#fff}.product .car{height:88px;border-radius:10px;background:linear-gradient(135deg,#e8f1eb,#cbded0);display:grid;place-items:center;font-size:36px;margin-bottom:9px}.product h3{font-size:15px;margin:4px 0}.price{font-weight:800;color:#147a48;font-size:17px}.product button{padding:9px;font-size:12px}.listitem{padding:10px 0;border-bottom:1px solid var(--line)}.listitem:last-child{border:0}
+footer{text-align:center;color:#78877e;font-size:12px;padding:20px}
+@media(min-width:600px){header{padding-top:28px}.amount{font-size:40px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top"><div class="brand">SAKAMOTO</div><div class="tag">UGANDA • REFERRALS</div></div>
+  <h1>Invite friends.<br>Earn together.</h1>
+  <p>A simple referral rewards dashboard.</p>
+</div></header>
+<main class="wrap">
+  <div id="auth" class="card">
+    <h2>Get started</h2>
+    <p class="muted">Create a local demo account to explore SAKAMOTO.</p>
+    <label for="fullName">Full name</label><input id="fullName" placeholder="Your name" autocomplete="name">
+    <label for="phone">Phone number</label><input id="phone" placeholder="07XXXXXXXX" inputmode="tel" autocomplete="tel">
+    <label for="authRef">Referral code (optional)</label><input id="authRef" placeholder="Enter a friend's code">
+    <button id="joinBtn">Create demo account</button>
+    <p class="muted">This prototype stores demo data only on this device. It does not create a real account.</p>
+  </div>
+
+  <div id="app" hidden>
+    <nav>
+      <button class="active" data-tab="home">Dashboard</button>
+      <button data-tab="products">Toyota cars</button><button data-tab="recharge">Recharge</button><button data-tab="refer">Refer friends</button>
+      <button data-tab="withdraw">Withdraw</button>
+      <button data-tab="account">Account</button>
+    </nav>
+    <section id="home">
+      <div class="card balance">
+        <small>Available demo balance</small>
+        <div class="amount" id="balance">UGX 0</div>
+        <small>Demo credits only — no real money is held.</small>
+      </div>
+      <div class="grid">
+        <div class="stat"><span class="muted">Successful referrals</span><b id="refCount">0</b></div>
+        <div class="stat"><span class="muted">Pending rewards</span><b>UGX 0</b></div>
+      </div>
+      <div class="card"><h3>How it works</h3>
+        <div class="listitem">1. Share your personal referral code.</div>
+        <div class="listitem">2. Friends register using your code.</div>
+        <div class="listitem">3. Rewards are credited only after referrals are verified under the real platform rules.</div>
+      </div>
+      <div class="notice">Demo mode: referral counts and balances are stored only in this browser. They are not verified earnings.</div>
+    </section>
+    <section id="products" hidden>
+      <div class="card"><h2>Toyota super cars</h2>
+        <p class="muted">Browse the five listed products and their prices in Ugandan shillings. The first four show the stated earning period and total. No daily percentage yield is applied. Checkout and delivery are not connected yet.</p>
+        <div class="products">
+          <div class="product"><div class="car">🚗</div><h3>Toyota GR Supra</h3><div class="price">UGX 10,000</div><p class="muted">Period: 20 days<br>Total stated earnings: <b>UGX 30,000</b></p><button class="secondary" onclick="productInfo('Toyota GR Supra')">View product</button></div>
+          <div class="product"><div class="car">🏎️</div><h3>Toyota GR86</h3><div class="price">UGX 30,000</div><p class="muted">Period: 30 days<br>Total stated earnings: <b>UGX 80,000</b></p><button class="secondary" onclick="productInfo('Toyota GR86')">View product</button></div>
+          <div class="product"><div class="car">🚙</div><h3>Toyota Land Cruiser</h3><div class="price">UGX 90,000</div><p class="muted">Period: 60 days<br>Total stated earnings: <b>UGX 400,000</b></p><button class="secondary" onclick="productInfo('Toyota Land Cruiser')">View product</button></div>
+          <div class="product"><div class="car">🚘</div><h3>Toyota Hilux</h3><div class="price">UGX 300,000</div><p class="muted">Period: 120 days<br>Total stated earnings: <b>UGX 1,800,000</b></p><button class="secondary" onclick="productInfo('Toyota Hilux')">View product</button></div>
+          <div class="product"><div class="car">🏁</div><h3>Toyota Century</h3><div class="price">UGX 1,500,000</div><button class="secondary" onclick="productInfo('Toyota Century')">View product</button></div>
+        </div>
+      </div>
+      <div class="notice">Prices, periods and stated totals are displayed as supplied. The fifth product has no earning period or total specified yet. These figures are not verified or guaranteed returns; confirm the business model and funding before accepting deposits. Please also confirm whether these are toy/model prices or actual vehicle prices.</div>
+    </section>
+    <section id="recharge" hidden>
+      <div class="card"><h2>Recharge account</h2>
+        <p class="muted">Use the mobile-money details below to make a manual deposit. Confirm the recipient carefully before sending.</p>
+        <div class="stat"><span class="muted">Mobile-money number</span><b>+256 766 373 698</b></div>
+        <div class="stat" style="margin-top:10px"><span class="muted">Account name</span><b>Solome Ndibaza Najjemba</b></div>
+        <button id="copyPayBtn">Copy payment details</button>
+        <p id="payCopyStatus" class="muted"></p>
+      </div>
+      <div class="card"><h3>Record a deposit for review</h3>
+        <p class="muted">This form only records a note in this browser. It does not verify payment or add funds to your balance.</p>
+        <label for="depositAmount">Amount sent (UGX)</label><input id="depositAmount" type="number" min="1" placeholder="Enter amount">
+        <label for="depositRef">Mobile-money transaction ID</label><input id="depositRef" placeholder="Enter transaction reference">
+        <button id="depositBtn">Save deposit note</button><p id="depositStatus" class="muted"></p>
+      </div>
+      <div class="notice">Never share your mobile-money PIN or one-time password. Deposits must be checked against the official transaction record by an authorized administrator before any account balance is credited.</div>
+    </section>
+    <section id="refer" hidden>
+      <div class="card"><h2>Your referral link</h2><p class="muted">Share this link with friends. In this prototype it opens the demo signup page.</p>
+        <div class="linkbox" id="refLink"></div>
+        <div class="row"><button id="copyBtn">Copy link</button><button class="secondary" id="shareBtn">Share</button></div>
+        <p class="muted" id="copyStatus"></p>
+      </div>
+      <div class="card"><h3>Your referral code</h3><div class="amount" style="font-size:26px" id="refCode"></div></div>
+      <div class="card"><h3>Referral earnings tiers</h3>
+        <p class="muted">Commission rates for eligible, verified product sales made by your referral network:</p>
+        <div class="listitem"><b>Tier 1 — Direct referrals</b><span style="float:right;color:#147a48;font-weight:800">25%</span><div class="muted">People who join using your referral code.</div></div>
+        <div class="listitem"><b>Tier 2 — Second level</b><span style="float:right;color:#147a48;font-weight:800">3%</span><div class="muted">People invited by your direct referrals.</div></div>
+        <div class="listitem"><b>Tier 3 — Third level</b><span style="float:right;color:#147a48;font-weight:800">1%</span><div class="muted">People invited by your second-level referrals.</div></div>
+      </div>
+
+      <div class="notice">These are configured display rates only. A real commission should be calculated only from genuine, completed and verified product sales, with clear terms and a funded payout source. Do not pay commissions merely for recruiting members, and do not promise guaranteed income. This prototype does not calculate or pay commissions yet.</div>
+    </section>
+    <section id="withdraw" hidden>
+      <div class="card"><h2>Request a withdrawal</h2>
+        <p class="muted">This form is a visual demo. It will not send money or contact MTN/Airtel.</p>
+        <label for="network">Mobile money network</label><select id="network"><option>MTN Mobile Money</option><option>Airtel Money</option></select>
+        <label for="withdrawPhone">Registered phone number</label><input id="withdrawPhone" placeholder="07XXXXXXXX" inputmode="tel">
+        <label for="withdrawAmount">Amount (UGX)</label><input id="withdrawAmount" type="number" min="1000" step="500" placeholder="5000">
+        <button id="requestBtn">Submit demo request</button><p id="withdrawStatus" class="muted"></p>
+      </div>
+      <div class="card"><h3>Withdrawal requests</h3><div id="requests" class="muted">No requests yet.</div></div>
+    </section>
+    <section id="account" hidden>
+      <div class="card"><h2>Account</h2><div class="listitem">Name: <b id="accountName"></b></div><div class="listitem">Phone: <b id="accountPhone"></b></div><div class="listitem">Referral code: <b id="accountCode"></b></div><button class="secondary" id="logoutBtn">Log out of this demo</button></div>
+      <div class="notice">For launch, add secure server-side authentication, database storage, admin review, privacy terms and payment-provider approval. Never store mobile-money PINs or OTPs.</div>
+    </section>
+  </div>
+</main>
+<footer>SAKAMOTO • Demo prototype • Not a bank or payment service</footer>
+<script>
+const $ = id => document.getElementById(id);
+const money = n => 'UGX ' + Number(n||0).toLocaleString('en-UG');
+let user = null;
+function productInfo(name){alert(name+' selected. Online ordering and payment are not enabled in this demo yet.');}
+$('copyPayBtn').onclick=async()=>{const details='SAKAMOTO recharge\nNumber: +256 766 373 698\nAccount name: Solome Ndibaza Najjemba';try{await navigator.clipboard.writeText(details);$('payCopyStatus').textContent='Payment details copied.'}catch(e){$('payCopyStatus').textContent=details}};
+$('depositBtn').onclick=()=>{const amount=Number($('depositAmount').value),ref=$('depositRef').value.trim();if(!amount||amount<1||!ref){$('depositStatus').textContent='Enter the amount and transaction ID.';return} $('depositStatus').textContent='Deposit note saved locally for admin review. Your balance has not been credited.';};
+function load(){try{return JSON.parse(localStorage.getItem('sakamoto_demo_user')||'null')}catch(e){return null}}
+function save(){localStorage.setItem('sakamoto_demo_user',JSON.stringify(user))}
+function codeFrom(name,phone){return ((name||'USER').replace(/[^a-z0-9]/gi,'').slice(0,4).toUpperCase()||'USER')+(String(phone).replace(/\D/g,'').slice(-4)||'0000')}
+function render(){
+  $('auth').hidden=!!user;$('app').hidden=!user;if(!user)return;
+  $('balance').textContent=money(user.balance);$('refCount').textContent=user.referrals.length;
+  $('refCode').textContent=user.code;$('accountCode').textContent=user.code;
+  $('accountName').textContent=user.name;$('accountPhone').textContent=user.phone;
+  const link=location.href.split('#')[0]+'?ref='+encodeURIComponent(user.code);
+  $('refLink').textContent=link;
+  const requests=$('requests');requests.replaceChildren();
+  if(!user.requests.length){requests.textContent='No requests yet.'}
+  else user.requests.forEach(r=>{
+    const item=document.createElement('div');item.className='listitem';
+    item.append(`${r.network} • ${money(r.amount)} • ${r.phone}`,document.createElement('br'));
+    const status=document.createElement('span');status.className='muted';status.textContent=r.status;
+    item.append(status);requests.append(item);
+  });
+}
+$('joinBtn').onclick=()=>{
+ const name=$('fullName').value.trim(),phone=$('phone').value.trim();
+ if(!name||!phone){alert('Please enter your name and phone number.');return}
+ user={name,phone,code:codeFrom(name,phone),balance:0,referrals:[],requests:[]};
+ save();render();
+};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));
+  document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!==b.dataset.tab);
+});
+$('copyBtn').onclick=async()=>{try{await navigator.clipboard.writeText($('refLink').textContent);$('copyStatus').textContent='Link copied.'}catch(e){$('copyStatus').textContent='Select and copy the link above.'}};
+$('shareBtn').onclick=async()=>{const data={title:'Join SAKAMOTO',text:'Use my referral link to join SAKAMOTO:',url:$('refLink').textContent};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{$('copyBtn').click()}};
+$('requestBtn').onclick=()=>{
+ const amount=Number($('withdrawAmount').value),phone=$('withdrawPhone').value.trim();
+ if(!phone||!Number.isFinite(amount)||amount<1000){$('withdrawStatus').textContent='Enter a valid phone number and an amount of at least UGX 1,000.';return}
+ user.requests.unshift({network:$('network').value,phone,amount,status:'Demo request — not sent'});
+ save();render();$('withdrawStatus').textContent='Demo request saved on this device only.';
+};
+$('logoutBtn').onclick=()=>{user=null;localStorage.removeItem('sakamoto_demo_user');render()};
+const params=new URLSearchParams(location.search);if(params.get('ref'))$('authRef').value=params.get('ref');
+user=load();render();
+</script>
+</body>
 </html>
